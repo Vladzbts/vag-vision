@@ -21,7 +21,7 @@
 .hero .makes button[data-make]{color:var(--ink);background:#0b1016f7;border:1px solid #56616b;transition:border-color .18s,box-shadow .18s}
 .hero .makes button[data-make]:hover{border-color:var(--ink)}
 .hero .makes button[data-make][aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink),inset 0 -3px 0 var(--ink);background:color-mix(in srgb,var(--ink) 10%,#080c10)}
-.vision [data-make="1"] svg{border-radius:50%;outline:1px solid #d5eaff;aspect-ratio:1;height:auto}
+.vision .makes [data-make="1"] > svg:not(.letter){border-radius:50%;outline:1px solid #d5eaff;aspect-ratio:1;height:auto}
 .vision .lime:hover{background:var(--lime);filter:brightness(1.12)}
 .vision .makes button svg.letter,.letter{width:var(--ww,76px);height:24px;max-width:70%;outline:0;border-radius:0;flex:0 1 auto}
 [data-make="0"]{--ww:57px}[data-make="1"]{--ww:106px}[data-make="4"]{--ww:85px}
